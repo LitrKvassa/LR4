@@ -6,16 +6,16 @@ import matplotlib.pyplot as plt
 
 data = {
     'start': 3,
-    'end': 10,
+    'end': 25,
     'step': 1,
-    'trials': 20,
+    'trials': 25,
     'w_min': 1,
     'w_max': 100,
     'v_min': 1,
     'v_max': 100,
     'val_min': 1,
     'val_max': 1000,
-    'cap_ratio': 0.35,
+    'cap_ratio': 0.5,
     'seed': 0,
 }
 
